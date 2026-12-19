@@ -29,5 +29,4 @@ python main.py
 
 ## Author
 
-**Abdullah Uzun** — Economics Undergraduate (Dual Degree: Istanbul Technical University & International University of Sarajevo)  
-[LinkedIn](https://www.linkedin.com/in/abdullah-uzun-41a20139b) · [GitHub](https://github.com/AbdullahU-econ)
+**Abdullah Uzun** — Economics Undergraduate (Dual Degree: Istanbul Technical University & International University of Sarajevo)
